@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+# SATLIB data (не грузим)
+satlib_samples/
+satlib_flat/
+benchset/
+*.cnf
+*.tar.gz
+
+# локальные файлы
+.DS_Store
